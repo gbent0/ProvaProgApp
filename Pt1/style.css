@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Inter", sans-serif;
+}
+
+.principal{
+    width: 100%;
+    height: 100vh;
+}
+
+.linha{
+    width: 100%;
+    height: 33.3333%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.quadrado-azul{
+    width: 100%;
+    height: 150px;
+    background-color: #4444cd;
+}
+
+.fonte{
+    height: 70px;
+    text-align: center;
+    color: white;
+    font-family: "Inter", sans-serif;
+}
+
+
+#q1{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.inputs{
+    height: 30%;
+    display: flex;
+    padding: 10px;
+    justify-content: start;
+    align-items: start;
+}
+
+.item{
+    width: 90%;
+    height: 15%;
+    display: flex;
+    align-items: center;
+}
+
+input{
+    width: 30%;
+    height: 20%;
+    margin-right: 10px;
+}
+
+.button{
+    width: 5%;
+    height: 20%;
+    background-color: rgb(76, 183, 18);
+    color: white;
+    border-radius: 5px;
+}
+
+.fonte2{
+    height: 30px;
+    text-align: center;
+    color: black;
+    font-family: "Inter", sans-serif;
+}
+
+.quadradoProduto{
+    width: 300px;
+    height: 450px;
+    background-color: orange;
+    padding: 30px;
+}
+
+.quadradoQuantidade{
+    width: 300px;
+    height: 450px;
+    background-color: green;
+    align-items: center;
+    justify-content: center;
+}
