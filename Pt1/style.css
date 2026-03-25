@@ -89,3 +89,17 @@ input{
     align-items: center;
     justify-content: center;
 }
+
+#q3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quadradoEstoque{
+    width: 300px;
+    height: 450px;
+    background-color: blue;
+    align-items: end;
+    justify-content: end;
+}
